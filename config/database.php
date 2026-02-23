@@ -63,6 +63,20 @@ return [
             ]) : [],
         ],
 
+        'ecommerce' => [
+    'driver'    => 'mysql',
+    'host'      => env('ECOMMERCE_DB_HOST', '127.0.0.1'),
+    'port'      => env('ECOMMERCE_DB_PORT', '3306'),
+    'database'  => env('ECOMMERCE_DB_DATABASE', 'ecommerce_db'),
+    'username'  => env('ECOMMERCE_DB_USERNAME', 'root'),
+    'password'  => env('ECOMMERCE_DB_PASSWORD', ''),
+    'charset'   => 'utf8mb4',
+    'collation' => 'utf8mb4_unicode_ci',
+    'prefix'    => '',
+    'strict'    => true,
+    'engine'    => null,
+],
+
         'mariadb' => [
             'driver' => 'mariadb',
             'url' => env('DB_URL'),
@@ -82,20 +96,6 @@ return [
                 (PHP_VERSION_ID >= 80500 ? \Pdo\Mysql::ATTR_SSL_CA : \PDO::MYSQL_ATTR_SSL_CA) => env('MYSQL_ATTR_SSL_CA'),
             ]) : [],
         ],
-
-        'ecommerce' => [
-    'driver'    => 'mysql',
-    'host'      => env('ECOMMERCE_DB_HOST', '127.0.0.1'),
-    'port'      => env('ECOMMERCE_DB_PORT', '3306'),
-    'database'  => env('ECOMMERCE_DB_DATABASE', 'ecommerce_db'),
-    'username'  => env('ECOMMERCE_DB_USERNAME', 'root'),
-    'password'  => env('ECOMMERCE_DB_PASSWORD', ''),
-    'charset'   => 'utf8mb4',
-    'collation' => 'utf8mb4_unicode_ci',
-    'prefix'    => '',
-    'strict'    => true,
-    'engine'    => null,
-],
 
         'pgsql' => [
             'driver' => 'pgsql',
